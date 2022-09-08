@@ -1,1 +1,36 @@
 use cases: fully dressed
+
+
+
+Use Case 1: Customer Account Creation
+Primary Actor: Customer
+Stakeholders and Interests: 
+* Customer: Wants to sign up for an account to use the ticketing system
+Preconditions: Customer has interest in attending an event
+Success Guarantee: Customer successfully creates an account with a unique username and password.
+Main Success Scenario: Customer successfully creates account and has access to the application
+Extensions: 
+* Customer's requested username or password does not meet requirements.
+Special Requirements: 
+* 
+Technology and Data Variations:
+* 
+Open Issues:
+
+Use Case 2: Event Search
+Primary Actor: Customer
+Stakeholders and Interests: 
+* Vendor wants Customer to be able to easily find the desired event's respective tickets
+* Customer wants to easily search for events
+Preconditions: Customer has an account and to be logged in.
+Success Guarantee: Customer will be able to view information on the event that they searched
+Main Success Scenario: Customer searches and finds desired event.
+Extensions: 
+Event was searched for but not found.
+Event was not found but a similar event was recommended
+Special Requirements:
+
+Technology and Data Variations list:
+
+Open Issues:
+
