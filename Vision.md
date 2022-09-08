@@ -1,1 +1,1 @@
-vision
+Our vision is to create a secure ticketing system for the College of Charleston to sell event tickets. Our goal is to allow users to purchase tickets from the College of Charleston while maintaining inventory and user account information.  
