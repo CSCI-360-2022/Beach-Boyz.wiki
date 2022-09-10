@@ -1,5 +1,3 @@
-#use cases: fully dressed
-
 
 
 ## Use Case 1: Customer Account Creation
