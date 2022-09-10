@@ -3,7 +3,7 @@
 ## Use Case 1: Customer Account Creation
 * Primary Actor: Customer
 * Stakeholders and Interests: 
-** Customer: Wants to sign up for an account to use the ticketing system
+  Customer: Wants to sign up for an account to use the ticketing system
 *Preconditions: Customer has interest in attending an event
 *Success Guarantee: Customer successfully creates an account with a unique username and password.
 *Main Success Scenario: Customer successfully creates account and has access to the application
