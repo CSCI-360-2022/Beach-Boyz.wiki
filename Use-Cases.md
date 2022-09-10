@@ -13,7 +13,7 @@
 *Special Requirements: 
  
 Technology and Data Variations:
-* 
+
 Open Issues:
 
 ## Use Case 2: Event Search
