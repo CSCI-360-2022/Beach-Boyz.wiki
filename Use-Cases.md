@@ -1,8 +1,8 @@
-use cases: fully dressed
+#use cases: fully dressed
 
 
 
-Use Case 1: Customer Account Creation
+## Use Case 1: Customer Account Creation
 Primary Actor: Customer
 Stakeholders and Interests: 
 * Customer: Wants to sign up for an account to use the ticketing system
@@ -17,7 +17,7 @@ Technology and Data Variations:
 * 
 Open Issues:
 
-Use Case 2: Event Search
+## Use Case 2: Event Search
 Primary Actor: Customer
 Stakeholders and Interests: 
 * Vendor wants Customer to be able to easily find the desired event's respective tickets
