@@ -22,9 +22,9 @@ Stakeholders and Interests:
 Preconditions: Customer has an account and to be logged in.  
 Success Guarantee: Customer will be able to view information on the event that they searched  
 Main Success Scenario: Customer searches and finds desired event.  
-Extensions: 
+Extensions:   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Event was searched for but not found.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Event was not found but a similar event was recommended.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Event was not found but a similar event was recommended.    
 Special Requirements:
 
 Technology and Data Variations list:
