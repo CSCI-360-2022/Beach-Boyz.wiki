@@ -29,7 +29,7 @@ Extensions:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Event was searched for but not found.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Event was not found but a similar event was recommended.    
 Special Requirements: System must be able to handle over 1000 events.   
-Technology and Data Variations list: User must have a functioning web browser for events to populate and auto-update and mainly to search for respective &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;event(s).  
+Technology and Data Variations list: User must have a functioning web browser for events to populate and auto-update and   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;mainly to search for respective event(s).  
 Open Issues:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Too many search requests crash system.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Valid searches do not yield the proper event(s) requested.
