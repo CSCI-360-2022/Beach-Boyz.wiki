@@ -5,14 +5,14 @@
 Stakeholders and Interests:   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Customer: Wants to sign up for an account to use the ticketing system    
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vendor: Wants to make sales   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;COFC: Wants a system to produce revenue  
-Preconditions: Customer has interest in attending an event
-  Success Guarantee: Customer successfully creates an account with a unique username and password.
-/Main Success Scenario: Customer successfully creates account and has access to the application
-/Extensions: Customer's requested username or password does not meet requirements.
-/Special Requirements: 
-/Technology and Data Variations:
-/Open Issues:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;COFC: Wants a system to produce revenue    
+Preconditions: Customer has interest in attending an event  
+Success Guarantee: Customer successfully creates an account with a unique username and password.  
+Main Success Scenario: Customer successfully creates account and has access to the application
+Extensions: Customer's requested username or password does not meet requirements.  
+Special Requirements:   
+Technology and Data Variations:  
+Open Issues:  
 
 ## Use Case 2: Event Search
 Primary Actor: Customer
