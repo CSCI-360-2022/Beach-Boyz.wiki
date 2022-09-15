@@ -10,8 +10,8 @@ Preconditions: Customer has interest in attending an event
 Success Guarantee: Customer successfully creates an account with a unique username and password.  
 Main Success Scenario: Customer successfully creates account and has access to the application.  
 Extensions: Customer's requested username or password does not meet requirements.  
-Special Requirements:   
-Technology and Data Variations:  
+Special Requirements: System must be able to handle simultaneous account creations and over 100000 user accounts.     
+Technology and Data Variations: System's MVP will only allow users to utilize a website.  
 Open Issues:  
 
 ## Use Case 2: Event Search
