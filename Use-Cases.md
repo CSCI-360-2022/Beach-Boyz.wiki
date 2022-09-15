@@ -1,7 +1,8 @@
 
 
 ## Use Case 1: Customer Account Creation
-* Primary Actor: Customer  Stakeholders and Interests: 
+* Primary Actor: Customer  
+Stakeholders and Interests: 
   Customer: Wants to sign up for an account to use the ticketing system
   Vendor: Wants to make sales 
   COFC: Wants a system to produce revenue
