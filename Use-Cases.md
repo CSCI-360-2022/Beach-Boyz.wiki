@@ -28,7 +28,7 @@ Main Success Scenario: Customer searches and finds desired event.
 Extensions:   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Event was searched for but not found.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Event was not found but a similar event was recommended.    
-Special Requirements: System must be able to handle over 1000 events. 
+Special Requirements: System must be able to handle over 1000 events.   
 Technology and Data Variations list: User must have a functioning web browser for events to populate and auto-update.  
 Open Issues:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Too many search requests crash system.  
