@@ -10,9 +10,12 @@ Preconditions: Customer has interest in attending an event
 Success Guarantee: Customer successfully creates an account with a unique username and password.  
 Main Success Scenario: Customer successfully creates account and has access to the application.  
 Extensions: Customer's requested username or password does not meet requirements.  
-Special Requirements: System must be able to handle simultaneous account creations and over 100000 user accounts.     
+Special Requirements: System must be able to handle simultaneous account creations and over 100,000 user accounts.     
 Technology and Data Variations: System's MVP will only allow users to utilize a website.  
 Open Issues:  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; User loses internet connection.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; User's username and password becomes leaked.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Bad actor uses another user's login credentials and obtains access.  
 
 ## Use Case 2: Event Search
 Primary Actor: Customer    
@@ -25,9 +28,8 @@ Main Success Scenario: Customer searches and finds desired event.
 Extensions:   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Event was searched for but not found.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Event was not found but a similar event was recommended.    
-Special Requirements:
-
-Technology and Data Variations list:
-
-Open Issues:
-
+Special Requirements: System must be able to handle over 1000 events. 
+Technology and Data Variations list: User must have a functioning web browser for events to populate and auto-update.  
+Open Issues:  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Too many search requests crash system.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Valid searches do not yield the proper event(s) requested.
