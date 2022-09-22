@@ -34,18 +34,18 @@ Open Issues:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Too many search requests crash system.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Valid searches do not yield the proper event(s) requested.
 
-##Use Case 3: Ticket Purchase
-Primary Actor: Customer
-Stakeholders and Interests:
-      Vendor wants Customer to be purchase tickets and utilize service.
-      Customer wants to easily purchase ticket.
-Preconditions: Customer has an account and has selected a desired event.
-Success Guarantee: Customer purchases ticket with online payment.
-Main Success Scenario: Customer pays for ticket.
-Extensions:
-      Tickets are sold out.
-      Customer/system rings up more than one transaction. Payment fails. Customer must try again.      
-Special Requirements: System must be able to handle simultaneous purchases on the same event while still managing inventory.
+## Use Case 3: Ticket Purchase  
+Primary Actor: Customer  
+Stakeholders and Interests:  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Vendor wants Customer to be purchase tickets and utilize service.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Customer wants to easily purchase ticket.  
+Preconditions: Customer has an account and has selected a desired event.  
+Success Guarantee: Customer purchases ticket with online payment.  
+Main Success Scenario: Customer pays for ticket.  
+Extensions:  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tickets are sold out.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Customer/system rings up more than one transaction. Payment fails. Customer must try again.        
+Special Requirements: System must be able to handle simultaneous purchases on the same event while still managing inventory.  
 Technology and Data Variations list: User must have a functioning web browser connected to wifi to be able to interact with the payment portal.
 Open Issues:
        Too many ticket requests at the same time may crash portal. 
