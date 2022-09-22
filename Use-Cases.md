@@ -46,22 +46,22 @@ Extensions:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tickets are sold out.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Customer/system rings up more than one transaction. Payment fails. Customer must try again.        
 Special Requirements: System must be able to handle simultaneous purchases on the same event while still managing inventory.  
-Technology and Data Variations list: User must have a functioning web browser connected to wifi to be able to interact with the payment portal.
-Open Issues:
-       Too many ticket requests at the same time may crash portal. 
-       Customer “double clicks” and buys too many tickets.
+Technology and Data Variations list: User must have a functioning web browser connected to wifi to be able to interact with the payment portal.  
+Open Issues:  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Too many ticket requests at the same time may crash portal. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Customer “double clicks” and buys too many tickets.
 
 ## Use Case 4: Ticket Confirmation
-Primary Actor: Customer
-Stakeholders and Interests:
-      Vendor wants Customer to receive confirmation of order
-      Customer wants to have receipt/proof.
-Preconditions: Customer has an account and to have paid for a ticket.
-Success Guarantee: Customer receives ticket ID# in the form of pdf/qr code.
-Main Success Scenario: Customer obtains ticket ID#/confirmation.
-Extensions:
-      System does not send customer confirmation.
-Special Requirements: N/A
-Technology and Data Variations list: User must have a device able to view pdfs/qr codes.
-Open Issues: Customer receives inaccurate confirmation.
+Primary Actor: Customer  
+Stakeholders and Interests:  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vendor wants Customer to receive confirmation of order  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Customer wants to have receipt/proof.  
+Preconditions: Customer has an account and to have paid for a ticket.  
+Success Guarantee: Customer receives ticket ID# in the form of pdf/qr code.  
+Main Success Scenario: Customer obtains ticket ID#/confirmation.  
+Extensions:  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;System does not send customer confirmation.  
+Special Requirements: N/A  
+Technology and Data Variations list: User must have a device able to view pdfs/qr codes.  
+Open Issues: Customer receives inaccurate confirmation.  
        
