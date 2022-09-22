@@ -45,8 +45,8 @@ Main Success Scenario: Customer pays for ticket.
 Extensions:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tickets are sold out.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Customer/system rings up more than one transaction. Payment fails. Customer must try again.        
-Special Requirements: System must be able to handle simultaneous purchases on the same event while still managing inventory.  
-Technology and Data Variations list: User must have a functioning web browser connected to wifi to be able to interact with the payment portal.  
+Special Requirements: System must be able to handle simultaneous purchases on the same event while still managing &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;inventory.  
+Technology and Data Variations list: User must have a functioning web browser connected to wifi to be able to interact with the &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;payment portal.  
 Open Issues:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Too many ticket requests at the same time may crash portal. 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Customer “double clicks” and buys too many tickets.
