@@ -1,2 +1,3 @@
 # Class Diagram for CofC Ticket System
-![IMG_0095 (1)](https://user-images.githubusercontent.com/70724034/193101237-7b354352-a561-46ee-b5c3-5c1ac0bb7fbb.jpg)
+![IMG_0105](https://user-images.githubusercontent.com/70724034/195716817-2b689305-8e2e-403c-b5a6-375a2490775c.jpg)
+
