@@ -65,3 +65,17 @@ Special Requirements: N/A
 Technology and Data Variations list: User must have a device able to view pdfs/qr codes.  
 Open Issues: Customer receives inaccurate confirmation.  
        
+
+## Use Case 5: Purchasing Too Many Tickets
+Primary Actor: Customer  
+Stakeholders and Interests:  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Customer wants to purchase as many tickets as possible for hopes of reselling for financial gain.    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vendor does not want ticket flipping and inventory issues.  
+Preconditions: Customer has an account and is attempting to load their cart up with more than x tickets.    
+Success Guarantee: Customer is prompted that their cart has exceeded the amount of tickets allowed.    
+Main Success Scenario: Customer can not purchase that many tickets.   
+Extensions:  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;n/a  
+Special Requirements: N/A  
+Technology and Data Variations list: User must have a device and be attempting to purchase tickets.   
+Open Issues: Customer uses multiple accounts to acquire more tickets.  
