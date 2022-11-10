@@ -1,0 +1,1 @@
+[Activity Diagram for use cases](https://lucid.app/lucidchart/5a9606f0-e521-4954-b5ab-94deb936c84b/edit?invitationId=inv_4c88dc45-7940-47fe-afe5-15927444a52a)
