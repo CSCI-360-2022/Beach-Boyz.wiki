@@ -1,1 +1,2 @@
-![Untitled Diagram](https://user-images.githubusercontent.com/111706464/189562406-b840221b-a87e-417b-a9f3-0a14826dc4cf.jpg)
+
+![Online shopping cart UML class diagram example - Page 2](https://user-images.githubusercontent.com/70724034/206483697-5d47b98a-71a4-4fec-abd2-9ad8ccef9231.jpeg)
