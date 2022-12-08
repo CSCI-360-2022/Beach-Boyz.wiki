@@ -1,3 +1,4 @@
 # Class Diagram for CofC Ticket System
-![IMG_0105](https://user-images.githubusercontent.com/70724034/195716817-2b689305-8e2e-403c-b5a6-375a2490775c.jpg)
+![Online shopping cart UML class diagram example - Page 7 (1)](https://user-images.githubusercontent.com/70724034/206487787-71b2d7cf-b941-4c0b-bf9e-c7ec21f9de1b.jpeg)
+
 
