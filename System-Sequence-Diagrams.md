@@ -1,11 +1,12 @@
 # Customer Account Creation
-![IMG_0084](https://user-images.githubusercontent.com/70724034/191798314-7494f55b-b738-4ac8-b25d-7bbbf6721d6e.jpg)
+![Online shopping cart UML class diagram example - UML Sequence_ Web Application Authentication (1)](https://user-images.githubusercontent.com/70724034/206485282-edf6c4ca-11b8-4cac-98eb-d902aa806191.jpeg)
 
 # Event Search
-![IMG_0085](https://user-images.githubusercontent.com/70724034/191799037-33391955-d44c-415e-9b0a-4f1f6e5b1d20.jpg)
+![Online shopping cart UML class diagram example - UML Sequence_ Web Application Authentication](https://user-images.githubusercontent.com/70724034/206485251-bd5ef75d-b97a-4fbf-b8f7-258051d96d75.jpeg)
 
 # Event Purchase
-![IMG_0088](https://user-images.githubusercontent.com/70724034/191799690-ee9e733f-1f02-4dca-8efa-1edbce613264.jpg)
+![Online shopping cart UML class diagram example - UML Sequence_ Web Application Authentication (2)](https://user-images.githubusercontent.com/70724034/206485963-d3836dc5-d4af-4653-95f2-d24e2051bfb0.jpeg)
 
 # Ticket Confirmation
-![IMG_0087](https://user-images.githubusercontent.com/70724034/191798607-5a0bcc6e-1890-4f7c-a492-00466cc5de04.jpg)
+![Online shopping cart UML class diagram example - UML Sequence_ Web Application Authentication (3)](https://user-images.githubusercontent.com/70724034/206485319-121af911-b5e9-4f24-aec9-a4ef8c002714.jpeg)
+a7c71636-0513-42cc-a8f1-04c6bbb675c0.jpeg)
