@@ -57,8 +57,8 @@ Stakeholders and Interests:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vendor wants Customer to receive confirmation of order  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Customer wants to have receipt/proof.  
 Preconditions: Customer has an account and to have paid for a ticket.  
-Success Guarantee: Customer receives ticket ID# in the form of pdf/qr code.  
-Main Success Scenario: Customer obtains ticket ID#/confirmation.  
+Success Guarantee: Customer receives display of success message.
+Main Success Scenario: Customer receives display of success message.
 Extensions:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;System does not send customer confirmation.  
 Special Requirements: N/A  
