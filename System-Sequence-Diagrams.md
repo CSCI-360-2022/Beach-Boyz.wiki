@@ -9,4 +9,3 @@
 
 # Ticket Confirmation
 ![Online shopping cart UML class diagram example - UML Sequence_ Web Application Authentication (3)](https://user-images.githubusercontent.com/70724034/206485319-121af911-b5e9-4f24-aec9-a4ef8c002714.jpeg)
-a7c71636-0513-42cc-a8f1-04c6bbb675c0.jpeg)
